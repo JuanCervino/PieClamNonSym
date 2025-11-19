@@ -183,7 +183,70 @@ texas_pieclam:
         scheduler_step_size: 3
         n_back_forth: 7
         first_func_in_fit: 'fit_prior'
-                         
+
+
+wisconsin_ieclam:
+    clamiter_init:
+        dim_feat: 36
+        s_reg: 0.1
+        l1_reg: 1
+    feat_opt:
+        lr: 0.000003
+        n_iter: 10000
+
+
+
+
+wisconsin_pieclam:
+    clamiter_init:
+        # dim_feat: 22
+        dim_feat: 24
+        l1_reg: 1 # note: s_reg: 0.1 could improve, non tested.
+    feat_opt:
+        lr: 0.000004
+        n_iter: 2000
+    prior_opt:
+        lr: 0.000005
+        n_iter: 2000
+        weight_decay: 0.1
+        noise_amp: 0.05
+    back_forth:
+        scheduler_gamma: 0.5
+        scheduler_step_size: 3
+        n_back_forth: 7
+        first_func_in_fit: 'fit_prior'
+
+
+cornell_ieclam:
+    clamiter_init:
+        dim_feat: 36
+        s_reg: 0.1
+        l1_reg: 1
+    feat_opt:
+        lr: 0.000003
+        n_iter: 10000
+                                        
+
+
+cornell_pieclam:
+    clamiter_init:
+        # dim_feat: 22
+        dim_feat: 24
+        l1_reg: 1 # note: s_reg: 0.1 could improve, non tested.
+    feat_opt:
+        lr: 0.000004
+        n_iter: 2000
+    prior_opt:
+        lr: 0.000005
+        n_iter: 2000
+        weight_decay: 0.1
+        noise_amp: 0.05
+    back_forth:
+        scheduler_gamma: 0.5
+        scheduler_step_size: 3
+        n_back_forth: 7
+        first_func_in_fit: 'fit_prior'
+
 texas_pclam:
     clamiter_init:
         dim_feat: 24
@@ -192,6 +255,223 @@ texas_pclam:
         lr: 0.000003
         n_iter: 1000
     back_forth:
+        first_func_in_fit: 'fit_prior'
+
+cornell_pclam:
+    clamiter_init:
+        dim_feat: 24
+        l1_reg: 1
+    feat_opt:
+        lr: 0.000003
+        n_iter: 1000
+    back_forth:
+        first_func_in_fit: 'fit_prior'
+
+wisconsin_pclam:
+    clamiter_init:
+        dim_feat: 24
+        l1_reg: 1
+    feat_opt:
+        lr: 0.000003
+        n_iter: 1000
+    back_forth:
+        first_func_in_fit: 'fit_prior'
+
+
+texas_bigclam:
+    clamiter_init:
+        dim_feat: 24
+        l1_reg: 1
+    feat_opt:
+        lr: 0.000003
+        n_iter: 1000
+    back_forth:
+        first_func_in_fit: 'fit_prior'
+
+cornell_bigclam:
+    clamiter_init:
+        dim_feat: 24
+        l1_reg: 1
+    feat_opt:
+        lr: 0.000003
+        n_iter: 1000
+    back_forth:
+        first_func_in_fit: 'fit_prior'
+
+wisconsin_bigclam:
+    clamiter_init:
+        dim_feat: 24
+        l1_reg: 1
+    feat_opt:
+        lr: 0.000003
+        n_iter: 1000
+    back_forth:
+        first_func_in_fit: 'fit_prior'
+
+
+citeseer_ieclam:
+    clamiter_init:
+        dim_feat: 36
+        s_reg: 0.1
+        l1_reg: 1
+    feat_opt:
+        lr: 0.000003
+        n_iter: 10000
+
+
+citeseer_bigclam:
+    clamiter_init:
+        # dim_feat: 22
+        dim_feat: 24
+        l1_reg: 1 # note: s_reg: 0.1 could improve, non tested.
+    feat_opt:
+        lr: 0.000004
+        n_iter: 2000
+    prior_opt:
+        lr: 0.000005
+        n_iter: 2000
+        weight_decay: 0.1
+        noise_amp: 0.05
+    back_forth:
+        scheduler_gamma: 0.5
+        scheduler_step_size: 3
+        n_back_forth: 7
+        first_func_in_fit: 'fit_prior'
+
+citeseer_pclam:
+    clamiter_init:
+        # dim_feat: 22
+        dim_feat: 24
+        l1_reg: 1 # note: s_reg: 0.1 could improve, non tested.
+    feat_opt:
+        lr: 0.000004
+        n_iter: 2000
+    prior_opt:
+        lr: 0.000005
+        n_iter: 2000
+        weight_decay: 0.1
+        noise_amp: 0.05
+    back_forth:
+        scheduler_gamma: 0.5
+        scheduler_step_size: 3
+        n_back_forth: 7
+        first_func_in_fit: 'fit_prior'
+
+citeseer_pieclam:
+    clamiter_init:
+        # dim_feat: 22
+        dim_feat: 24
+        l1_reg: 1 # note: s_reg: 0.1 could improve, non tested.
+    feat_opt:
+        lr: 0.000004
+        n_iter: 2000
+    prior_opt:
+        lr: 0.000005
+        n_iter: 2000
+        weight_decay: 0.1
+        noise_amp: 0.05
+    back_forth:
+        scheduler_gamma: 0.5
+        scheduler_step_size: 3
+        n_back_forth: 7
+        first_func_in_fit: 'fit_prior'
+
+
+cora_ieclam:
+    clamiter_init:
+        dim_feat: 36
+        s_reg: 0.1
+        l1_reg: 1
+    feat_opt:
+        lr: 0.000003
+        n_iter: 10000
+
+
+cora_bigclam:
+    clamiter_init:
+        # dim_feat: 22
+        dim_feat: 24
+        l1_reg: 1 # note: s_reg: 0.1 could improve, non tested.
+    feat_opt:
+        lr: 0.000004
+        n_iter: 2000
+    prior_opt:
+        lr: 0.000005
+        n_iter: 2000
+        weight_decay: 0.1
+        noise_amp: 0.05
+    back_forth:
+        scheduler_gamma: 0.5
+        scheduler_step_size: 3
+        n_back_forth: 7
+        first_func_in_fit: 'fit_prior'
+
+cora_pclam:
+    clamiter_init:
+        # dim_feat: 22
+        dim_feat: 24
+        l1_reg: 1 # note: s_reg: 0.1 could improve, non tested.
+    feat_opt:
+        lr: 0.000004
+        n_iter: 2000
+    prior_opt:
+        lr: 0.000005
+        n_iter: 2000
+        weight_decay: 0.1
+        noise_amp: 0.05
+    back_forth:
+        scheduler_gamma: 0.5
+        scheduler_step_size: 3
+        n_back_forth: 7
+        first_func_in_fit: 'fit_prior'
+
+cora_pieclam:
+    clamiter_init:
+        # dim_feat: 22
+        dim_feat: 24
+        l1_reg: 1 # note: s_reg: 0.1 could improve, non tested.
+    feat_opt:
+        lr: 0.000004
+        n_iter: 2000
+    prior_opt:
+        lr: 0.000005
+        n_iter: 2000
+        weight_decay: 0.1
+        noise_amp: 0.05
+    back_forth:
+        scheduler_gamma: 0.5
+        scheduler_step_size: 3
+        n_back_forth: 7
+        first_func_in_fit: 'fit_prior'
+
+
+pubmed_ieclam:
+    clamiter_init:
+        dim_feat: 36
+        s_reg: 0.1
+        l1_reg: 1
+    feat_opt:
+        lr: 0.000003
+        n_iter: 10000
+
+
+pubmed_pieclam:
+    clamiter_init:
+        # dim_feat: 22
+        dim_feat: 24
+        l1_reg: 1 # note: s_reg: 0.1 could improve, non tested.
+    feat_opt:
+        lr: 0.000004
+        n_iter: 2000
+    prior_opt:
+        lr: 0.000005
+        n_iter: 2000
+        weight_decay: 0.1
+        noise_amp: 0.05
+    back_forth:
+        scheduler_gamma: 0.5
+        scheduler_step_size: 3
+        n_back_forth: 7
         first_func_in_fit: 'fit_prior'
 
 # 88  88  dP"Yb  88""Yb 88  dP 88 88b 88 .dP"Y8 

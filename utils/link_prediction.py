@@ -38,7 +38,7 @@ def omit_dyads_random(
     '''
     # 0. pre-processing
     if p_sample_edge == 0:
-        return ((torch.empty(2, 0), torch.empty(2, 0)), edge_index, edge_attr)
+        return (torch.empty(2, 0), torch.empty(2, 0)), edge_index, edge_attr
    
     assert p_sample_edge <= 1, 'p_sample_edge should be a probability'
     
@@ -76,9 +76,9 @@ def omit_dyads_random(
     edge_attr_rearanged = torch.cat([torch.ones(B.shape[1]), torch.zeros(C.shape[1]), torch.zeros(D.shape[1]), torch.zeros(A.shape[1])]).bool()
 
     
-    dyads_to_omit = ((C, D), edge_index_rearanged, edge_attr_rearanged)
+    dyads_to_omit = (C, D)
     
-    return dyads_to_omit
+    return dyads_to_omit, edge_index_rearanged, edge_attr_rearanged
 
 
 
